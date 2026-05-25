@@ -1,0 +1,44 @@
+Fedora VM Installed
+Installed Fedora Workstation 44 in VirtualBox
+
+VM Specs:
+ 4GB RAM
+ 2 CPU cores
+ 40GB storage
+
+Learned:
+ What an ISO is
+ How to attach ISO to a VM
+ Basic GitHub setup
+
+An ISO is a digital disc used to install operating systems
+
+Used Fedora ISO - Fedora-Workstation-Live-44-1.7.x86_64.iso
+
+Practiced basic Linux commands:
+
+#pwd
+Print Working Directory
+This shows me the current directory in the filesystem
+
+#ls
+List
+This lists the files and folders in the current directory
+
+#whoami
+Shows the current logged in user
+
+#uname -a
+shows the kernel and system information
+
+#sudo dnf update
+sudo means to run as administrator
+dnf is the fedora package manager
+update installs updates
+
+Fedora Update Troubleshooting
+Attempted to update Fedora after install but they were interrupted.
+
+This happened because I ran the updates through the live installer before making an account
+
+I shutdown the VM, restarted it which prompted me with making a user and upon reupdating, it was successful.
